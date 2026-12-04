@@ -24,10 +24,24 @@ Most of what I build sits below the comfortable layers. Bootloaders, firmware, d
 - [zestify](https://github.com/IO-ZetZor/zestify): a standalone Quickshell shell for Hyprland, written in QML.
 - [caelestia-zeti](https://github.com/IO-ZetZor/caelestia-zeti): QML tweaks for Caelestia. Per-monitor wallpapers, video wallpapers, colours, and a lock screen settings page.
 
+<p align="center">
+  <img src="assets/visor.gif" alt="Visor boot menu" width="560">
+  <br>
+  <sub>Visor, mid-boot.</sub>
+</p>
+
 The rest are forks and experiments.
 
 ## Currently
 
 Writing bootloaders, drivers, terminal players, emulators, and other low-level projects in C, Rust and C++. Ricing Linux when I need a break from code.
 
+<p align="center">
+  <img src="assets/rem.gif" alt="Rem" width="320">
+</p>
+
 「お前は、すごい奴だよ、『ナツキ・スバル』」
+
+<p align="center">
+  <img src="assets/subaru.gif" alt="What an amazing guy" width="240">
+</p>
