@@ -36,6 +36,3 @@ Writing bootloaders, drivers, terminal players, emulators, and other low-level p
 
 「お前は、すごい奴だよ、『ナツキ・スバル』」
 
-<p align="center">
-  <img src="assets/subaru-circle.gif" alt="Subaru blinking beside a bird" width="220">
-</p>
