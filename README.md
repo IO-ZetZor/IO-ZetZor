@@ -2,7 +2,7 @@
   <img src="assets/miku.gif" alt="Miku with swaying hair" width="220">
 </p>
 
-# ZetZor
+<h1 align="center">ZetZor</h1>
 
 Low-level developer. High-level suffering.
 
