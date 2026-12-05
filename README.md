@@ -40,8 +40,9 @@ Writing bootloaders, drivers, terminal players, emulators, and other low-level p
   <img src="assets/rem.gif" alt="Rem" width="320">
 </p>
 
-「お前は、すごい奴だよ、『ナツキ・スバル』」
-
 <p align="center">
-  <img src="assets/subaru.gif" alt="What an amazing guy" width="240">
+  <img src="assets/miku.gif" alt="Miku with swaying hair" width="220">
+  <img src="assets/subaru.gif" alt="Subaru blinking beside a bird" width="220">
 </p>
+
+「お前は、すごい奴だよ、『ナツキ・スバル』」
