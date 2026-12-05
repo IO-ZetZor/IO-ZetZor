@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/miku.gif" alt="Miku with swaying hair" width="220">
+  <img src="assets/miku-circle.gif" alt="Miku with swaying hair" width="220">
 </p>
 
 <h1 align="center">ZetZor</h1>
@@ -37,5 +37,5 @@ Writing bootloaders, drivers, terminal players, emulators, and other low-level p
 「お前は、すごい奴だよ、『ナツキ・スバル』」
 
 <p align="center">
-  <img src="assets/subaru.gif" alt="Subaru blinking beside a bird" width="220">
+  <img src="assets/subaru-circle.gif" alt="Subaru blinking beside a bird" width="220">
 </p>
